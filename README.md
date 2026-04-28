@@ -1,1 +1,1 @@
-Attached are the data and code used in Talbott et al. [Year]
+Above is the data and code used in "Quantitative assessment of feather wear supports two individuals in the 2024 Pacific Coast records of Blue Rock-Thrush (Monticola solitarius)" by Jason Talbott, Nolan Clements and Peter Pyle. Currently in revision/press.
